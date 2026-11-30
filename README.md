@@ -1,6 +1,7 @@
 # audion-bin
 
 <!-- START_VERSION_LOGS -->
+* **2026-11-30** — Automatically updated and deployed package release files to **v1.5.1**.
 * **2026-11-23** — Automatically updated and deployed package release files to **v1.5.0**.
 * **2026-11-09** — Automatically updated and deployed package release files to **v1.4.3**.
 * **2026-10-27** — Automatically updated and deployed package release files to **v1.4.2**.
